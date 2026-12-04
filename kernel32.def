@@ -1,0 +1,11 @@
+LIBRARY kernel32.dll
+EXPORTS
+CreateThread
+FlushInstructionCache
+GetCurrentProcess
+GetModuleHandleA
+GetTickCount
+Sleep
+VirtualAlloc
+VirtualProtect
+VirtualQuery
